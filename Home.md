@@ -18,7 +18,9 @@ From a technical perspective, those are very cool! The user can program in the s
 
 # Technical information
 
-## Production dependencies
+## Third-party dependencies
+
+### Production dependencies
 
 * This project was bootstrapped with [Create React App](https://reactjs.org/docs/create-a-new-react-app.html#create-react-app).
 * This project uses [Redux](https://redux.js.org/) and [Immutable.js](https://immutable-js.github.io/immutable-js/) for state management.
@@ -27,13 +29,13 @@ From a technical perspective, those are very cool! The user can program in the s
 * This project uses [React Beautiful DND](https://github.com/atlassian/react-beautiful-dnd) for drag & drop support.
     * We have some insight into [[combining Material-UI and React Beautiful DND | Beautiful-Material]]
 
-## Test dependencies
+### Test dependencies
 
 * The tests for this project use [chai-immutable](https://github.com/astorije/chai-immutable) to get assertions that work on immutable.js objects.
 * That means this project uses the [chai](https://www.chaijs.com/) assertions library.
 * [Jest](https://jestjs.io/) is the test runner provided by [Create React App](https://reactjs.org/docs/create-a-new-react-app.html#create-react-app).
 
-## Development dependencies
+### Development dependencies
 
 *  This project uses [Prettier](https://prettier.io/) to format code.
 *  This project uses [Husky](https://github.com/typicode/husky) for git hooks.
