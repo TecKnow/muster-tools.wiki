@@ -36,9 +36,9 @@ From a technical perspective, those are very cool! The user can program in the s
 * [Jest](https://jestjs.io/) is the test runner provided by [Create React App](https://reactjs.org/docs/create-a-new-react-app.html#create-react-app).
 
 ### Development dependencies
-
+*  This project uses [ESLint](https://eslint.org/) for code sanity checks.
 *  This project uses [Prettier](https://prettier.io/) to format code.
 *  This project uses [Husky](https://github.com/typicode/husky) for git hooks.
-*  This project uses [lint-staged](https://github.com/okonet/lint-staged) to automatically apply prettier to committed files.
-*  This project includes [ESLint](https://eslint.org/) in its development dependencies but does not apply it automatically.
+*  This project uses [pretty-quick](https://prettier.io/) and Husky to apply prettier to staged files.
+*  This project uses [lint-staged](https://github.com/okonet/lint-staged) to apply ESLint to JavaScript files pre-commit. 
 *  There is a [Sublime](https://www.sublimetext.com/) project file in version control for convenience.
